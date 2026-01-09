@@ -1,38 +1,41 @@
 'use client';
 
 import { Card } from '@/components/ui/Card';
-import { mostOrderedFood } from '@/lib/data';
+import { Button } from '@/components/ui/Button';
+
+const foodItems = [
+  { name: 'Fresh Salad Bowl', price: 'IDR 45,000', emoji: '🥗' },
+  { name: 'Chicken Noodles', price: 'IDR 75,000', emoji: '🍜' },
+  { name: 'Smoothie Fruits', price: 'IDR 45,000', emoji: '🥤' },
+  { name: 'Hot Chicken Wings', price: 'IDR 45,000', emoji: '🍗' },
+];
 
 export function MostOrderedFood() {
   return (
-    <Card>
-      <h3 className="text-sm font-semibold text-text-primary mb-1">Most Ordered Food</h3>
-      <p className="text-xs text-text-muted mb-4">Adipiscing elit, sed do eiusmod tempor</p>
+    <Card className="h-full">
+      {/* Header */}
+      <div className="flex items-start justify-between mb-4">
+        <div>
+          <h3 className="text-sm font-semibold text-text-primary">Most Ordered Food</h3>
+          <p className="text-xs text-gray-400 mt-0.5">Adipiscing elit, sed do eiusmod tempor</p>
+        </div>
+        <Button variant="outline" size="sm">View Report</Button>
+      </div>
 
+      {/* Food List */}
       <div className="space-y-3">
-        {mostOrderedFood.map((food) => (
+        {foodItems.map((item, index) => (
           <div
-            key={food.id}
-            className="flex items-center gap-3 p-2 rounded-lg hover:bg-page-bg transition-colors cursor-pointer"
+            key={index}
+            className="flex items-center justify-between py-2 border-b border-gray-100 last:border-0"
           >
-            {/* Food Icon */}
-            <div
-              className="w-10 h-10 rounded-full flex items-center justify-center text-lg"
-              style={{ backgroundColor: `${food.color}20` }}
-            >
-              {food.id === 1 && '🥗'}
-              {food.id === 2 && '🍜'}
-              {food.id === 3 && '🥤'}
-              {food.id === 4 && '🍗'}
+            <div className="flex items-center gap-3">
+              <div className="w-10 h-10 rounded-lg bg-gray-100 flex items-center justify-center text-xl">
+                {item.emoji}
+              </div>
+              <span className="text-sm font-medium text-gray-700">{item.name}</span>
             </div>
-
-            {/* Food Details */}
-            <div className="flex-1">
-              <h4 className="text-sm font-medium text-text-primary">{food.name}</h4>
-            </div>
-
-            {/* Price */}
-            <span className="text-xs text-text-muted">{food.price}</span>
+            <span className="text-sm text-gray-500">{item.price}</span>
           </div>
         ))}
       </div>
