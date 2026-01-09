@@ -19,7 +19,7 @@ export function ClientLayout({ children }: { children: React.ReactNode }) {
       {/* Main Content Area - Offset by sidebar width */}
       <div className="main-content">
         {/* Header */}
-        <Header />
+        <Header toggleSidebar={toggleSidebar} />
 
         {/* Page Content */}
         <main className="p-6 bg-page-bg min-h-[calc(100vh-64px)]">

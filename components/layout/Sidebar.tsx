@@ -51,13 +51,21 @@ export function Sidebar({ isOpen, toggleSidebar }: SidebarProps) {
       {/* Sidebar */}
       <aside
         className={`
-          fixed top-6 left-6 w-[150px] flex-1 gap-6          
+          fixed z-50 flex flex-col
+          bg-white lg:bg-transparent
+          transition-transform duration-300 ease-in-out
+
+          /* Mobile styles: Full height drawer */
+          top-0 left-0 h-full w-64 shadow-xl lg:shadow-none
+
+          /* Desktop styles: Floating sidebar */
+          lg:top-6 lg:left-6 lg:w-64 lg:h-[calc(100vh-48px)] lg:rounded-2xl
+
           ${isOpen ? 'translate-x-0' : '-translate-x-full'} 
           lg:translate-x-0
         `}
       >
-        <div className=" flex flex-col justify-between
-        gap-6">
+        <div className="flex flex-col h-full justify-between gap-6 bg-white lg:rounded-2xl lg:shadow-card lg:h-full overflow-hidden">
           {/* Logo Section */}
           <div className="p-6 pb-8">
             <div className="flex items-center justify-between">
