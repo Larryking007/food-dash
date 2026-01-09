@@ -1,12 +1,24 @@
 'use client';
 
-import { Search, Bell, ChevronDown } from 'lucide-react';
+import { Search, Bell, ChevronDown, Menu } from 'lucide-react';
 
-export function Header() {
+interface HeaderProps {
+  toggleSidebar?: () => void;
+}
+
+export function Header({ toggleSidebar }: HeaderProps) {
   return (
-    <header className="h-16 bg-white flex items-center justify-center gap-6">
+    <header className="h-16 bg-white flex items-center justify-between lg:justify-center gap-4 px-4 lg:px-0">
+      {/* Mobile Toggle */}
+      <button
+        className="lg:hidden p-2 -ml-2 hover:bg-gray-100 rounded-lg text-gray-700"
+        onClick={toggleSidebar}
+      >
+        <Menu size={24} />
+      </button>
+
       {/* Search Bar - Wide with icon on right */}
-      <div className="relative right-20 flex-1 max-w-[530px]">
+      <div className="relative flex-1 max-w-[530px]">
         <input
           type="text"
           placeholder="Search"
@@ -25,7 +37,7 @@ export function Header() {
           <div className="w-9 h-9 rounded-full bg-gradient-to-br from-yellow-400 to-orange-500 flex items-center justify-center">
             <span className="text-white text-sm">🍔</span>
           </div>
-          <span className="text-sm font-medium text-gray-700">Delicious Burger</span>
+          <span className="hidden md:inline text-sm font-medium text-gray-700">Delicious Burger</span>
           <ChevronDown size={16} className="text-gray-400" />
         </div>
 
