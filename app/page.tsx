@@ -11,21 +11,32 @@ export default function Dashboard() {
       {/* Page Title */}
       <h1 className="text-2xl font-bold text-text-primary mb-6">Dashboard</h1>
 
-      {/* Dashboard Grid */}
-      <div className="grid grid-cols-3 gap-5">
-        {/* Row 1 */}
-        <RevenueCard />
-        <OrderTimeChart />
-
-        {/* Stats Counter - Centered between rows */}
-        <div className="col-span-3 flex justify-center py-2">
-          <StatsCounter />
+      {/* Top Row - Revenue and Order Time */}
+      <div className="grid grid-cols-3 gap-5 mb-5">
+        <div className="col-span-2 border border-gray-200 rounded-xl">
+          <RevenueCard />
         </div>
+        <div className="border border-gray-200 rounded-xl">
+          <OrderTimeChart />
+        </div>
+      </div>
 
-        {/* Row 2 */}
-        <RatingCard />
-        <MostOrderedFood />
-        <OrdersCard />
+      {/* Stats Counter - Centered */}
+      <div className="flex justify-center py-4 mb-5">
+        <StatsCounter />
+      </div>
+
+      {/* Bottom Row - Rating, Most Ordered, Orders */}
+      <div className="grid grid-cols-3 gap-5">
+        <div className="border border-gray-200 rounded-xl">
+          <RatingCard />
+        </div>
+        <div className="border border-gray-200 rounded-xl">
+          <MostOrderedFood />
+        </div>
+        <div className="border border-gray-200 rounded-xl">
+          <OrdersCard />
+        </div>
       </div>
     </div>
   );

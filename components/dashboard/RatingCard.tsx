@@ -4,42 +4,38 @@ import { Card } from '@/components/ui/Card';
 
 export function RatingCard() {
   return (
-    <Card className="overflow-hidden">
+    <Card className="h-full">
       <h3 className="text-sm font-semibold text-text-primary mb-1">Your Rating</h3>
-      <p className="text-xs text-text-muted mb-4">Lorem ipsum dolor sit amet, consectetur</p>
+      <p className="text-xs text-gray-400 mb-4">Lorem ipsum dolor sit amet, consectetur</p>
 
-      {/* Venn Diagram Style Rating */}
-      <div className="relative h-[180px] w-full">
-        {/* Orange ring with name */}
-        <div className="absolute left-2 top-4">
+      {/* Venn Diagram Style Rating Circles */}
+      <div className="relative h-[200px] w-full">
+        {/* Hygiene - Top Left (Purple/Blue circle) */}
+        <div className="absolute left-6 top-2">
+          <div className="w-[100px] h-[100px] rounded-full bg-[#818CF8] flex flex-col items-center justify-center text-white shadow-lg border-4 border-[#6366F1]">
+            <span className="text-2xl font-bold leading-none">85%</span>
+            <span className="text-[10px] mt-1">Hygiene</span>
+          </div>
+        </div>
+
+        {/* Food Taste - Right (Large Orange circle with ring) */}
+        <div className="absolute right-2 top-6">
           <div className="relative w-[130px] h-[130px]">
             {/* Outer orange ring */}
-            <div className="absolute inset-0 rounded-full border-[6px] border-chart-orange"></div>
-            {/* Name label - rotated */}
-            <div className="absolute inset-0 flex items-center justify-center">
-              <span
-                className="text-[10px] font-bold text-chart-purple tracking-[0.15em] whitespace-nowrap"
-                style={{ transform: 'rotate(-20deg)' }}
-              >
-                NNADI EMMANUEL
-              </span>
+            <div className="absolute inset-0 rounded-full border-4 border-[#F97316]"></div>
+            {/* Inner filled circle */}
+            <div className="absolute inset-2 rounded-full bg-[#F97316] flex flex-col items-center justify-center text-white">
+              <span className="text-3xl font-bold leading-none">85%</span>
+              <span className="text-xs mt-1">Food Taste</span>
             </div>
           </div>
         </div>
 
-        {/* Food Taste 85% - Orange filled circle */}
-        <div className="absolute right-4 top-2">
-          <div className="w-[90px] h-[90px] rounded-full bg-chart-orange flex flex-col items-center justify-center text-white shadow-lg">
-            <span className="text-2xl font-bold leading-none">85%</span>
-            <span className="text-[9px] mt-1">Food Taste</span>
-          </div>
-        </div>
-
-        {/* Packaging 92% - Teal filled circle */}
-        <div className="absolute left-6 bottom-0">
-          <div className="w-[75px] h-[75px] rounded-full bg-chart-teal flex flex-col items-center justify-center text-white shadow-lg">
+        {/* Packaging - Bottom Left (Teal/Cyan circle) */}
+        <div className="absolute left-2 bottom-2">
+          <div className="w-[90px] h-[90px] rounded-full bg-[#22D3EE] flex flex-col items-center justify-center text-white shadow-lg border-4 border-[#06B6D4]">
             <span className="text-xl font-bold leading-none">92%</span>
-            <span className="text-[8px] mt-0.5">Packaging</span>
+            <span className="text-[9px] mt-1">Packaging</span>
           </div>
         </div>
       </div>

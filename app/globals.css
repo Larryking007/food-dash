@@ -73,6 +73,13 @@ body {
   -moz-osx-font-smoothing: grayscale;
 }
 
+/* Main content layout */
+.main-content {
+  margin-left: 200px !important;
+  min-height: 100vh;
+  position: relative;
+}
+
 /* Custom scrollbar */
 ::-webkit-scrollbar {
   width: 6px;

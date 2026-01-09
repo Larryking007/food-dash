@@ -16,20 +16,18 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className="antialiased">
-        <div className="flex min-h-screen">
-          {/* Sidebar */}
-          <Sidebar />
+        {/* Sidebar - Fixed */}
+        <Sidebar />
 
-          {/* Main Content Area */}
-          <div className="flex-1 ml-[200px]">
-            {/* Header */}
-            <Header />
+        {/* Main Content Area - Offset by sidebar width */}
+        <div className="main-content">
+          {/* Header */}
+          <Header />
 
-            {/* Page Content */}
-            <main className="p-6 bg-page-bg min-h-[calc(100vh-64px)]">
-              {children}
-            </main>
-          </div>
+          {/* Page Content */}
+          <main className="p-6 bg-page-bg min-h-[calc(100vh-64px)]">
+            {children}
+          </main>
         </div>
       </body>
     </html>
