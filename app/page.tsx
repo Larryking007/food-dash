@@ -3,7 +3,6 @@ import { OrderTimeChart } from "@/components/dashboard/OrderTimeChart";
 import { RatingCard } from "@/components/dashboard/RatingCard";
 import { MostOrderedFood } from "@/components/dashboard/MostOrderedFood";
 import { OrdersCard } from "@/components/dashboard/OrdersCard";
-import { StatsCounter } from "@/components/dashboard/StatsCounter";
 
 export default function Dashboard() {
   return (
@@ -19,11 +18,6 @@ export default function Dashboard() {
         <div className="border border-gray-200 rounded-xl">
           <OrderTimeChart />
         </div>
-      </div>
-
-      {/* Stats Counter - Centered */}
-      <div className="flex justify-center py-4 mb-5">
-        <StatsCounter />
       </div>
 
       {/* Bottom Row - Rating, Most Ordered, Orders */}

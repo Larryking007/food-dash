@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import "./globals.css";
-import { Sidebar } from "@/components/layout/Sidebar";
-import { Header } from "@/components/layout/Header";
+import { ClientLayout } from "@/components/layout/ClientLayout";
 
 export const metadata: Metadata = {
   title: "GoodFood Dashboard",
@@ -16,19 +15,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className="antialiased">
-        {/* Sidebar - Fixed */}
-        <Sidebar />
-
-        {/* Main Content Area - Offset by sidebar width */}
-        <div className="main-content">
-          {/* Header */}
-          <Header />
-
-          {/* Page Content */}
-          <main className="p-6 bg-page-bg min-h-[calc(100vh-64px)]">
-            {children}
-          </main>
-        </div>
+        <ClientLayout>{children}</ClientLayout>
       </body>
     </html>
   );
