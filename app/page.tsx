@@ -6,29 +6,31 @@ import { OrdersCard } from "@/components/dashboard/OrdersCard";
 
 export default function Dashboard() {
   return (
-    <div>
+    <div className="">
       {/* Page Title */}
-      <h1 className="text-2xl font-bold text-text-primary mb-6">Dashboard</h1>
+      <h1 className="">Dashboard</h1>
 
       {/* Top Row - Revenue and Order Time */}
-      <div className="grid grid-cols-3 gap-5 mb-5">
-        <div className="col-span-2 border border-gray-200 rounded-xl">
+      <div className="grid grid-cols-3 gap-6 mb-5 relative 
+      left-6 divide-x-1 divide-gray-300 ">
+        <div className="col-span-2 ">
           <RevenueCard />
         </div>
-        <div className="border border-gray-200 rounded-xl">
+        <div>
           <OrderTimeChart />
         </div>
       </div>
-
+      <hr color="white" />
       {/* Bottom Row - Rating, Most Ordered, Orders */}
-      <div className="grid grid-cols-3 gap-5">
-        <div className="border border-gray-200 rounded-xl">
+      <div className="grid grid-cols-3 gap-8 relative left-6 top-8
+    ">
+        <div className="">
           <RatingCard />
         </div>
-        <div className="border border-gray-200 rounded-xl">
+        <div className="border border-transparent">
           <MostOrderedFood />
         </div>
-        <div className="border border-gray-200 rounded-xl">
+        <div className="">
           <OrdersCard />
         </div>
       </div>

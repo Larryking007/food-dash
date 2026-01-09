@@ -51,16 +51,13 @@ export function Sidebar({ isOpen, toggleSidebar }: SidebarProps) {
       {/* Sidebar */}
       <aside
         className={`
-          fixed top-0 left-0 h-full w-[200px] 
-          bg-gray-50 
-          border-r border-gray-100 
-          z-50
-          transform transition-transform duration-300 
+          fixed top-6 left-6 w-[150px] flex-1 gap-6          
           ${isOpen ? 'translate-x-0' : '-translate-x-full'} 
           lg:translate-x-0
         `}
       >
-        <div className="h-full flex flex-col">
+        <div className=" flex flex-col justify-between
+        gap-6">
           {/* Logo Section */}
           <div className="p-6 pb-8">
             <div className="flex items-center justify-between">
@@ -81,10 +78,10 @@ export function Sidebar({ isOpen, toggleSidebar }: SidebarProps) {
           </div>
 
           {/* Scrollable content area */}
-          <div className="px-4 flex-1 overflow-y-auto">
+          <div className="px-4 flex-1  gap-6">
             {/* MENU Section */}
-            <div className="mb-8">
-              <h3 className="text-xs font-semibold text-gray-400 uppercase tracking-wide mb-3 px-3">
+            <div className="mb-8 flex-1 justify-between gap-6">
+              <h3 className="text-xs text-gray-400 uppercase tracking-wide mb-6 px-1">
                 Menu
               </h3>
               <nav className="space-y-1">
@@ -92,12 +89,12 @@ export function Sidebar({ isOpen, toggleSidebar }: SidebarProps) {
                   <button
                     key={idx}
                     className={`
-                      w-full flex items-center gap-3 
-                      px-3 py-2.5 rounded-lg 
+                      w-full flex gap-3 
+                      px-3 rounded-lg 
                       transition-all duration-200
                       ${item.active
                         ? 'bg-indigo-50 text-indigo-600'
-                        : 'text-gray-500 hover:bg-gray-100 hover:text-gray-700'
+                        : 'text-gray-500  hover:bg-gray-100 hover:text-gray-700'
                       }
                     `}
                   >
@@ -113,7 +110,7 @@ export function Sidebar({ isOpen, toggleSidebar }: SidebarProps) {
 
             {/* OTHERS Section */}
             <div>
-              <h3 className="text-xs font-semibold text-gray-400 uppercase tracking-wide mb-3 px-3">
+              <h3 className="text-xs flex-1 justify-between text-gray-400 uppercase tracking-wide mb-3 px-3">
                 Others
               </h3>
               <nav className="space-y-1">

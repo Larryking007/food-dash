@@ -4,16 +4,16 @@ import { Search, Bell, ChevronDown } from 'lucide-react';
 
 export function Header() {
   return (
-    <header className="h-16 bg-white border-b border-gray-100 flex items-center justify-between px-6">
+    <header className="h-16 bg-white flex items-center justify-center gap-6">
       {/* Search Bar - Wide with icon on right */}
-      <div className="relative flex-1 max-w-[500px]">
+      <div className="relative right-20 flex-1 max-w-[530px]">
         <input
           type="text"
           placeholder="Search"
-          className="w-full h-11 px-4 pr-12 rounded-lg bg-[#F5F6FA] border border-gray-200 text-sm text-gray-700 placeholder:text-gray-400 focus:outline-none focus:ring-2 focus:ring-[#6366F1]/20 focus:border-[#6366F1]"
+          className="w-full h-11 px-6 pr-12 rounded-lg bg-[#F5F6FA] border border-gray-200 text-sm text-gray-700 placeholder:text-gray-400 focus:outline-none "
         />
         <Search
-          className="absolute right-4 top-1/2 -translate-y-1/2 text-gray-400"
+          className="absolute right-6 top-1/2 -translate-y-1/2 text-gray-400"
           size={18}
         />
       </div>

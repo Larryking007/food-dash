@@ -25,7 +25,7 @@ export function RevenueCard() {
 
       {/* Revenue Amount */}
       <div className="mb-1">
-        <h2 className="text-[28px] font-bold text-text-primary">IDR 7.852.000</h2>
+        <h2 className="text-[20px]  text-text-primary">IDR 7.852.000</h2>
       </div>
 
       {/* Percentage Change */}

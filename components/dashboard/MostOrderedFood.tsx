@@ -12,11 +12,11 @@ const foodItems = [
 
 export function MostOrderedFood() {
   return (
-    <Card className="h-full">
+    <Card className="h-full ">
       {/* Header */}
       <div className="flex items-start justify-between mb-4">
         <div>
-          <h3 className="text-sm font-semibold text-text-primary">Most Ordered Food</h3>
+          <h3 className="text-sm  text-text-primary">Most Ordered Food</h3>
           <p className="text-xs text-gray-400 mt-0.5">Adipiscing elit, sed do eiusmod tempor</p>
         </div>
         <Button variant="outline" size="sm">View Report</Button>
@@ -27,7 +27,7 @@ export function MostOrderedFood() {
         {foodItems.map((item, index) => (
           <div
             key={index}
-            className="flex items-center justify-between py-2 border-b border-gray-100 last:border-0"
+            className="flex items-center justify-between py-2 "
           >
             <div className="flex items-center gap-3">
               <div className="w-10 h-10 rounded-lg bg-gray-100 flex items-center justify-center text-xl">

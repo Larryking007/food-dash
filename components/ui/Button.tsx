@@ -18,7 +18,7 @@ export function Button({
   const baseStyles = 'inline-flex items-center justify-center font-medium rounded-lg transition-all duration-200';
 
   const variants = {
-    primary: 'bg-sidebar-active text-white hover:bg-opacity-90',
+    primary: 'bg-sidebar-active text-white rounded-lg-200 hover:bg-opacity-90',
     outline: 'border border-sidebar-active text-sidebar-active hover:bg-sidebar-active hover:text-white',
     ghost: 'text-text-secondary hover:text-text-primary hover:bg-gray-100',
   };
